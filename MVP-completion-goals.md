@@ -15,7 +15,7 @@ AudioFog, a SoundCloud clone, is an artist-first platform that allows users to p
 - Users can edit existing sounds
 - Users can delete or remove sounds
 
-## 4. Playing songs/progress bar (06/07/2021, 2 days)
+## 4. Playing sounds/progress bar (06/07/2021, 2 days)
 - Users can play uploaded sounds
 - Progress bar for current sound is displayed on the page
 - Sounds will continuously play
