@@ -39,4 +39,3 @@
 
 + `user_id` references `users`  
 + `sound_id` references `sounds`
-+ index on `[sound_id, :user_id], unique: true`
