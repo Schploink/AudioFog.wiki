@@ -33,7 +33,7 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `sound_id`        | integer   | not null, indexed, foreign key | 
-| `sound_timestamp` | string    | not null           
+| `comment_text`    | string    | not null           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
