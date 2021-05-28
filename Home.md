@@ -5,5 +5,5 @@ AudioFog is a full stack project by Kevin O'Connor creating a clone of the Sound
 + [MVP completion goals](mvp-completion)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
++ [Frontend routes](frontend-routes)
 + [Backend routes](backend-routes)
