@@ -15,7 +15,6 @@
 + `DELETE /api/session` - log out
 
 ### `sounds`
-+ `GET /api/sounds` - returns displayed sounds
 + `GET /api/sounds/:id` - returns a specific sound
 + `POST /api/sounds` - creates a sound
 + `PATCH /api/sounds/:id` - edit a sound
