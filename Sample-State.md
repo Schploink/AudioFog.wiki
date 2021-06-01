@@ -6,16 +6,19 @@
         id: 1,
         description: "my cousins dog made a mixtape",
         uploaderId: 12,
+        url: "/sounds/dogz"
       },
       2: {
         id: 2,
         description: "my cousins best friends moms dog made a mixtape",
         uploaderId: 15,
+        url: "/sounds/momzdogz"
       },
       3: {
         id: 3,
         description: "my mixtape",
         uploaderId: 12,
+        url: "/sounds/dawg"
       }
     },
     users: {
